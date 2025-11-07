@@ -1,0 +1,17 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Badeen+Display&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+    /* Colors */
+    --color-brand: #2563eb; /* Brand blue */
+    --color-brand-600: #2563eb;
+    --color-brand-700: #1e40af;
+    --color-mint-500: oklch(0.72 0.11 178);
+
+    /* Fonts */
+    --font-roboto: "Roboto", sans-serif;
+    --font-badeen: "Badeen Display", system-ui;
+}
+
+/* npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch */

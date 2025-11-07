@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tailwind Playground</title>
+
+    <link rel="stylesheet" href="./src/output.css" rel="stylesheet">
+</head>
+
+<body class="min-h-screen bg-slate-50">
+    <header class="p-4 mb-10">
+        <h1 class="text-2xl font-semibold">Think Sustainable</h1>
+    </header>
+
+    <main class="max-w-md mx-auto">
+        <!-- hero -->
+        <div class="text-left space-y-6">
+            <h2 class="text-slate-900">
+                Designing a sustainable future in creative computing
+            </h2>
+
+            <p class="text-slate-600">
+                Small choices in code, tooling, and media can have large energy impacts. Let's build efficient,
+                accessible, longer lasting interfaces.
+            </p>
+
+            <button
+                class="w-full bg-slate-900 hover:bg-slate-700 text-white rounded-lg text-left py-3 px-6 transition-colors focus:ring-2 focus:ring-slate-400 focus:ring-offset-2">
+                Learn more
+            </button>
+        </div>
+
+        <hr class="my-12 text-slate-300" />
+
+        <!-- why it matters -->
+        <div class="space-y-6">
+            <h2 class="text-slate-900 font-semibold text-xl">
+                Why it matters
+            </h2>
+            <p class="text-slate-600">
+                Sustainable practice reduces energy use, supports accessibility, and keeps experiences fast for
+                everyone. It is also a design mindset that values clarity and restraint.
+            </p>
+            <ul class="text-slate-600 list-disc list-inside space-y-3">
+                <li>Efficient Assets</li>
+                <li>Inclusive by default</li>
+                <li>Fewer dependencies</li>
+            </ul>
+        </div>
+
+        <hr class="my-12 text-slate-300" />
+
+        <!-- practical actions -->
+        <div class="space-y-6 mb-10">
+            <h2 class="text-slate-900 font-semibold text-xl">
+                Practical actions
+            </h2>
+
+            <!-- cards -->
+            <div class="flex gap-4 bg-white rounded-lg px-4 py-4 items-center border border-slate-200">
+                <label class="flex items-center cursor-pointer space-x-4">
+                    <input type="checkbox" class="peer hidden" />
+                    <div
+                        class="size-10 rounded border-2 border-none bg-slate-100 peer-checked:bg-blue-200 flex items-center justify-center transition">
+                        <svg class="w-3 h-3 text-white hidden peer-checked:block" xmlns="http://www.w3.org/2000/svg"
+                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <span class="text-slate-700">Optimise images with modern formats</span>
+                </label>
+            </div>
+
+            <div class="flex gap-4 bg-white rounded-lg px-4 py-4 items-center border border-slate-200">
+                <label class="flex items-center cursor-pointer space-x-4">
+                    <input type="checkbox" class="peer hidden" />
+                    <div
+                        class="size-10 rounded border-2 border-none bg-slate-100 peer-checked:bg-blue-200 flex items-center justify-center transition">
+                        <svg class="w-3 h-3 text-white hidden peer-checked:block" xmlns="http://www.w3.org/2000/svg"
+                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <span class="text-slate-700">Prefer system fonts or a very small font set</span>
+                </label>
+            </div>
+
+            <div class="flex gap-4 bg-white rounded-lg px-4 py-4 items-center border border-slate-200">
+                <label class="flex items-center cursor-pointer space-x-4">
+                    <input type="checkbox" class="peer hidden" />
+                    <div
+                        class="size-10 rounded border-2 border-none bg-slate-100 peer-checked:bg-blue-200 flex items-center justify-center transition">
+                        <svg class="w-3 h-3 text-white hidden peer-checked:block" xmlns="http://www.w3.org/2000/svg"
+                            fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+                        </svg>
+                    </div>
+                    <span class="text-slate-700">Remove unused libraries and code</span>
+                </label>
+            </div>
+
+        </div>
+
+        <!-- showcase image -->
+        <div>
+            <img src="/assets/showcase.jpg" alt="Showcase image"
+                class="w-full h-64 rounded-lg object-cover my-5 opacity-60" />
+            <p class="text-slate-600 text-center">
+                Student projects exploring lower energy design
+            </p>
+        </div>
+
+        <hr class="my-12 text-slate-300" />
+
+        <!-- call to action -->
+        <div class="text-left space-y-6 mb-15">
+            <h2 class="text-slate-900">
+                Join the conversation
+            </h2>
+
+            <p class="text-slate-600">
+                Contribute ideas for a low energy, high impact toolkit at IADT
+            </p>
+
+            <button
+                class="w-full bg-slate-900 hover:bg-slate-700 text-white rounded-lg text-left py-3 px-6 transition-colors focus:ring-2 focus:ring-slate-400 focus:ring-offset-2">
+                Get involved
+            </button>
+        </div>
+    </main>
+
+    <footer class="border-slate-200 my-6 text-center text-slate-400 text-lg">
+        &copy; IADT Creative Computing
+
+    </footer>
+</body>
+
+</html>
